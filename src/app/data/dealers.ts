@@ -273,6 +273,12 @@ export const DEALER_REGIONS: readonly DealerRegion[] = [
         address: 'Unit 29 Fischer,Blessing Ninela Road, Hillcrest, 3610',
       },
       {
+        name: 'Airworx Racing',
+        phone: '032 001 0590',
+        tel: '+27320010590',
+        address: 'Beach, Plaza Umhlali, 1 Old Main Rd, Umhlali, Ballito, 4420',
+      },
+      {
         name: 'Alfie Cox Racing',
         phone: '031 007 0410',
         tel: '+27310070410',
@@ -686,7 +692,7 @@ export const DEALER_REGIONS: readonly DealerRegion[] = [
         address: '243 Nickle Street, Prosperita, Windhoek, Namibia, 10025',
       },
       {
-        name: 'Central Cycles Namibia',
+        name: 'FAST. Namibia',
         phone: '+264 811 283 180',
         tel: '+264811283180',
         address: 'Unit 5 - N040, TV Moore Street, Southern Industrial Area, Windhoek, Namibia',
