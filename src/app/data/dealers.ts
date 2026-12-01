@@ -20,8 +20,8 @@ export const DEALER_REGIONS: readonly DealerRegion[] = [
     dealers: [
       {
         name: '266 Suspension',
-        phone: '084 593 9734',
-        tel: '+27845939734',
+        phone: '0785049478',
+        tel: '+27785049478',
         address: '10 Schonefeld Avenue, Bonaero Park, Kempton Park, 1622',
       },
       {
